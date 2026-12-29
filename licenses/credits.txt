@@ -1,0 +1,13 @@
+Source Sans 3 and Source Serif 4 by Adobe
+The fonts are packaged in WOFF2 format. See the included SIL Open Font Licenses.
+https://github.com/adobe-fonts/source-sans
+https://github.com/adobe-fonts/source-serif
+
+Google Scholar, GitHub, and LinkedIn glyphs from Font Awesome Free 6.7.2
+Copyright 2024 Fonticons, Inc. Licensed under CC BY 4.0.
+The icons are styled in the site's link color. Brand names and marks belong
+to their respective owners.
+https://fontawesome.com/license/free
+https://creativecommons.org/licenses/by/4.0/
+
+The original text, linked documents and photograph retain their respective rights.
